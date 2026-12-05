@@ -8,7 +8,7 @@ Stdlib only, deterministic.
 import os
 from pathlib import Path
 
-ENTRY = "The stars say your wallet finally stops bleeding next week, healed at last, completely empty."
+ENTRY = "The stars say your wallet finally stops bleeding next week, healed at last, bone-dry."
 
 
 def main() -> None:
